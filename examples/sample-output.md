@@ -1,4 +1,4 @@
-# Worked Example Output (Synthetic Panel + 21-Day fuelOS Log)
+# Worked Example Output (Illustrative, made-up data) (Synthetic Panel + 21-Day fuelOS Log)
 
 Below is an example of what Claude or ChatGPT produces when pairing [synthetic-function-panel.md](synthetic-function-panel.md) with the 21-day seeded fuelOS demo account (`Alex`, 34M).
 
